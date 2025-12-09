@@ -1,0 +1,2 @@
+# Real-Estate-Investment-Advisor-Predicting-Property-Profitability-Future-Value
+A Real Estate Investment Advisor using ML to predict property profitability &amp; future value in the Indian housing market. It features an interactive Streamlit dashboard for market analysis &amp; transparent, property-specific advice using SHAP Explainability to show which factors (price..)drive the prediction, fostering trustworthy investment decisions.
